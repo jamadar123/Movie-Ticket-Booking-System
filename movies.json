@@ -1,0 +1,26 @@
+[
+    {
+        "movie_id": "M01",
+        "name": "Avengers",
+        "genre": "Action",
+        "language": "English"
+    },
+    {
+        "movie_id": "M02",
+        "name": "Kantara",
+        "genre": "Drama",
+        "language": "Kannada"
+    },
+    {
+        "movie_id": "M03",
+        "name": "Interstellar",
+        "genre": "Sci-Fi",
+        "language": "English"
+    },
+    {
+        "movie_id": "M04",
+        "name": "Toxic",
+        "genre": "Action",
+        "language": "Kannada/Eng"
+    }
+]
