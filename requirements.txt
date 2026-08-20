@@ -1,0 +1,10 @@
+# Movie Ticket Booking System - Requirements
+#
+# This project uses only Python's standard library
+# (json, os) and therefore has NO external dependencies.
+#
+# Minimum Python version required: Python 3.7+
+#
+# No packages need to be installed via pip.
+# This file is included for completeness / academic submission
+# requirements only.
